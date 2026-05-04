@@ -592,7 +592,7 @@ static bool execute_line(const string& line) {
         }
     }
 
-    // ---- external pipeline ----
+    // ---- external pipeline ---
     int upIn = 0, upOut = 0;
     for (auto& c : cmds) {
         if (c.userPipeIn  > 0) upIn  = c.userPipeIn;

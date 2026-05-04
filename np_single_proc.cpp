@@ -10,7 +10,6 @@
 #define DEFAULT_USER_NAME "(no name)"
 
 using namespace std;
-
 const char kWelcome_Message[] =
     "****************************************\n"
     "** Welcome to the information server. **\n"
