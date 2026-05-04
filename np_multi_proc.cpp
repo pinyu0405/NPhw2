@@ -75,7 +75,7 @@ static void sem_unlock() { sembuf op{0, +1, SEM_UNDO}; semop(g_semid, &op, 1); }
 static int           g_shmid = -1;
 static SharedState*  g_shm   = nullptr;
 
-// per-process state ------------------------------------------------------
+// per-process state
 static int    g_my_id = 0;       // this process's user id (in child)
 static int    g_my_fd = -1;      // client socket
 static map<string,string>  g_env;
