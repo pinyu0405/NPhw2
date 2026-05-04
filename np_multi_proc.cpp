@@ -66,7 +66,7 @@ struct SharedState {
     UPipeRec   pipes[MAX_PIPES];
 };
 
-// SysV semaphore ops -----------------------------------------------------
+// SysV semaphore ops
 static int g_semid = -1;
 static void sem_lock()   { sembuf op{0, -1, SEM_UNDO}; semop(g_semid, &op, 1); }
 static void sem_unlock() { sembuf op{0, +1, SEM_UNDO}; semop(g_semid, &op, 1); }
